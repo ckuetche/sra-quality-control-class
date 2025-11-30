@@ -1,0 +1,20 @@
+Files in galaxy array: SRR2221834_qc.txt SRR2221838_qc.txt SRR2221842_qc.txt SRR2221846_qc.txt SRR2221850_qc.txt SRR2221854_qc.txt
+Files in ncbi array: SRR2221834_metadata.csv SRR2221838_metadata.csv SRR2221842_metadata.csv SRR2221846_metadata.csv SRR2221850_metadata.csv SRR2221854_metadata.csv
+The number of reads match between SRR2221834_qc.txt and SRR2221834_metadata.csv: 11432823 vs 11432823
+The number of bases do not match between SRR2221834_qc.txt and SRR2221834_metadata.csv: 571600000.0 vs 571641150
+------------------------
+The number of reads match between SRR2221838_qc.txt and SRR2221838_metadata.csv: 11990210 vs 11990210
+The number of bases do not match between SRR2221838_qc.txt and SRR2221838_metadata.csv: 599500000.0 vs 599510500
+------------------------
+The number of reads match between SRR2221842_qc.txt and SRR2221842_metadata.csv: 11104077 vs 11104077
+The number of bases do not match between SRR2221842_qc.txt and SRR2221842_metadata.csv: 555200000.0 vs 555203850
+------------------------
+The number of reads match between SRR2221846_qc.txt and SRR2221846_metadata.csv: 11891142 vs 11891142
+The number of bases do not match between SRR2221846_qc.txt and SRR2221846_metadata.csv: 594500000.0 vs 594557100
+------------------------
+The number of reads match between SRR2221850_qc.txt and SRR2221850_metadata.csv: 10111041 vs 10111041
+The number of bases do not match between SRR2221850_qc.txt and SRR2221850_metadata.csv: 505500000.0 vs 505552050
+------------------------
+The number of reads match between SRR2221854_qc.txt and SRR2221854_metadata.csv: 10953360 vs 10953360
+The number of bases do not match between SRR2221854_qc.txt and SRR2221854_metadata.csv: 547600000.0 vs 547668000
+------------------------

@@ -1,0 +1,12 @@
+##FastQC	0.12.1
+>>Basic Statistics	pass
+#Measure	Value
+Filename	SRR2221854.gz
+File type	Conventional base calls
+Encoding	Sanger / Illumina 1.9
+Total Sequences	10953360
+Total Bases	547.6
+Sequences flagged as poor quality	0
+Sequence length	50
+%GC	44
+>>END_MODULE
